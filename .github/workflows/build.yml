@@ -40,7 +40,7 @@ jobs:
           KS_ALIAS: ${{ secrets.KS_ALIAS }}
           KS_PASS: ${{ secrets.KS_PASS }}
           KEY_PASS: ${{ secrets.KEY_PASS }}
-        run: ./build.sh
+        run: bash ./build.sh
 
       - uses: actions/upload-artifact@v4
         with:

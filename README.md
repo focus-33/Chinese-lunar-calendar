@@ -23,3 +23,6 @@
 ```
 bash build.sh      # 产物: build/MyCalendar.apk
 ```
+
+## 第三方内容
+日志字体 "Ma Shan Zheng" (马善政) 采用 SIL Open Font License 1.1, 许可文本见 `app/assets/fonts/OFL.txt`。

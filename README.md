@@ -21,5 +21,5 @@
 ## 本地构建
 需要 JDK 17+、curl:
 ```
-./build.sh        # 产物: build/MyCalendar.apk
+bash build.sh      # 产物: build/MyCalendar.apk
 ```

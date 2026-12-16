@@ -11,6 +11,6 @@
         </LinearLayout>
         <TextView android:id="@id/extra_tips" android:visibility="gone" style="@style/extra_tips_text_style" />
         <TextView android:id="@id/yiji_extra" android:visibility="gone" style="@style/extra_tips_text_style" />
-        <s0.o android:textSize="@dimen/title_txt_size" android:textColor="#ff2a4b7c" android:textColorHint="#ff9aa6bb" android:gravity="top|start" android:id="@id/note_edit" android:background="@drawable/content_bg" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/extra_info_margin" android:layout_weight="1.0" android:minHeight="140.0dip" android:hint="记录今天的日志…" android:inputType="textMultiLine" android:maxLength="100" android:lineSpacingExtra="4.0dip" android:imeOptions="flagNoExtractUi" />
+        <s0.o android:textSize="@dimen/title_txt_size" android:textColor="#ff2a4b7c" android:textColorHint="#ff9aa6bb" android:gravity="top|start" android:id="@id/note_edit" android:background="@drawable/content_bg" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/extra_info_margin" android:layout_weight="1.0" android:minHeight="140.0dip" android:hint="双击激活，再点任意处书写…" android:inputType="textMultiLine" android:maxLength="100" android:lineSpacingExtra="4.0dip" android:imeOptions="flagNoExtractUi" />
     </LinearLayout>
 </com.concise.mycalendar.widget.MyScrollView>

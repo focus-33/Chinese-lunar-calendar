@@ -116,11 +116,59 @@
     return v0
 .end method
 
+# 返回去掉末尾空白(空格/全角空格/换行/制表)后的长度
+.method private static c(Ljava/lang/String;)I
+    .locals 3
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    :goto_0
+    if-lez v0, :cond_1
+
+    add-int/lit8 v1, v0, -0x1
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v1
+
+    const/16 v2, 0x20
+
+    if-eq v1, v2, :cond_0
+
+    const/16 v2, 0xa
+
+    if-eq v1, v2, :cond_0
+
+    const/16 v2, 0x9
+
+    if-eq v1, v2, :cond_0
+
+    const/16 v2, 0x3000
+
+    if-ne v1, v2, :cond_1
+
+    :cond_0
+    add-int/lit8 v0, v0, -0x1
+
+    goto :goto_0
+
+    :cond_1
+    return v0
+.end method
+
 # 让输入框失去焦点并收起键盘
 .method private d()V
     .locals 2
 
     iget-object v0, p0, Ls0/n;->a:Landroid/widget/EditText;
+
+    move-object v1, v0
+
+    check-cast v1, Ls0/o;
+
+    invoke-virtual {v1}, Ls0/o;->k()V
 
     invoke-virtual {v0}, Landroid/view/View;->hasFocus()Z
 
@@ -357,59 +405,38 @@
     return-void
 .end method
 
-# 焦点变化: 获得焦点且为空 -> 自动补首行缩进; 失去焦点 -> 仅含空白则清空, 并收起键盘
+# 焦点变化: 获得焦点时位置由双击决定; 失去焦点 -> 去掉末尾多余空白(中间的版式保留), 并收起键盘
 .method public onFocusChange(Landroid/view/View;Z)V
-    .locals 3
+    .locals 4
 
-    iget-object v0, p0, Ls0/n;->a:Landroid/widget/EditText;
-
-    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v1
-
-    if-eqz p2, :cond_1
-
-    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    const-string v2, "\u3000\u3000"
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->append(Ljava/lang/CharSequence;)V
-
-    :cond_0
-    invoke-virtual {v0}, Landroid/widget/TextView;->length()I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/EditText;->setSelection(I)V
+    if-eqz p2, :cond_0
 
     return-void
 
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    :cond_0
+    iget-object v0, p0, Ls0/n;->a:Landroid/widget/EditText;
+
+    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ls0/n;->c(Ljava/lang/String;)I
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-    invoke-static {v1}, Ls0/n;->b(Ljava/lang/String;)Z
+    move-result v3
 
-    move-result v1
+    if-ge v2, v3, :cond_1
 
-    if-eqz v1, :cond_2
+    invoke-interface {v1, v2, v3}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
 
-    const-string v1, ""
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :cond_2
+    :cond_1
     invoke-static {v0}, Ls0/n;->e(Landroid/view/View;)V
 
     return-void

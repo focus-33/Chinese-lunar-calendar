@@ -61,6 +61,8 @@
 
 
 
+.field private D:Ls0/n;
+
 .field private final x:Landroid/content/BroadcastReceiver;
 
 
@@ -757,11 +759,38 @@
     return-void
 .end method
 
+.method private m(Lr0/a;)V
+    .locals 3
+
+    iget-object v0, p0, Ls0/c;->D:Ls0/n;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Lr0/a;->f()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Lr0/a;->e()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Lr0/a;->d()I
+
+    move-result p1
+
+    invoke-virtual {v0, v1, v2, p1}, Ls0/n;->a(III)V
+
+    :cond_0
+    return-void
+.end method
+
 .method private s(Lr0/a;)V
     .locals 18
 
     .line 1
     move-object/from16 v0, p0
+
+    invoke-direct/range {p0 .. p1}, Ls0/c;->m(Lr0/a;)V
 
     .line 2
     .line 3
@@ -1773,6 +1802,20 @@
 
     .line 16
     iput-object p1, p0, Ls0/c;->d:Landroid/view/View;
+
+    sget v1, Lcom/concise/mycalendar/R$id;->note_edit:I
+
+    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/EditText;
+
+    new-instance v2, Ls0/n;
+
+    invoke-direct {v2, v1}, Ls0/n;-><init>(Landroid/widget/EditText;)V
+
+    iput-object v2, p0, Ls0/c;->D:Ls0/n;
 
     .line 17
     .line 18

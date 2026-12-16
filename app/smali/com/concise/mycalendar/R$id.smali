@@ -138,6 +138,8 @@
 
 .field public static wv_link:I = 0x7f0800a2
 
+.field public static note_edit:I = 0x7f0800a4
+
 .field public static yiji_extra:I = 0x7f0800a3
 
 

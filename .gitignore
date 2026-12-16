@@ -1,0 +1,6 @@
+.tools/
+build/
+*.keystore
+*.jks
+app/build/
+app/dist/

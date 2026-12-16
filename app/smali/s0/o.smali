@@ -881,7 +881,7 @@
 
     move-result v6
 
-    invoke-virtual {p0}, Landroid/widget/TextView;->getTotalPaddingBottom()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v7
 

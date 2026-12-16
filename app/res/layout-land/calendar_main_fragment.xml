@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/background_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.concise.mycalendar.views.CalendarView android:id="@id/main_dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <com.concise.mycalendar.widget.MyScrollView android:id="@id/root_scrollview" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/root_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/extra_info_view" style="@style/extra_style">
+                <TextView android:textColor="@color/lunar_info_txt_color" android:id="@id/lunar_first_line_txt" style="@style/extra_text_style" />
+                <TextView android:id="@id/lunar_info" style="@style/extra_text_style" />
+                <TextView android:textSize="@dimen/holiday_tips_text_size" android:textColor="@color/extra_holiday_color" android:id="@id/holiday_tips" android:visibility="gone" style="@style/extra_text_style" />
+            </LinearLayout>
+            <TextView android:id="@id/extra_tips" android:visibility="gone" style="@style/extra_tips_text_style" />
+            <TextView android:id="@id/yiji_extra" android:visibility="gone" style="@style/extra_tips_text_style" />
+        </LinearLayout>
+    </com.concise.mycalendar.widget.MyScrollView>
+</LinearLayout>

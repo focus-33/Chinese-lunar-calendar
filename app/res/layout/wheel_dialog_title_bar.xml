@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/wheel_title_bar_background_color" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/wheel_title_bar_title_size" android:textColor="@color/wheel_title_bar_title_color" android:gravity="left" android:id="@id/wheel_id_title_bar_title" android:padding="@dimen/wheel_title_bar_padding_v" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/wheel_title_bar_title_size" android:textColor="@color/wheel_title_bar_convert_color" android:id="@id/wheel_id_title_second_title" android:paddingTop="@dimen/wheel_title_bar_padding_v" android:paddingRight="@dimen/wheel_title_bar_padding_v" android:paddingBottom="@dimen/wheel_title_bar_padding_v" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/wheel_title_bar_title_size" android:textColor="@color/wheel_title_bar_convert_color" android:gravity="right" android:id="@id/wheel_id_title_bar_convert" android:paddingTop="@dimen/wheel_title_bar_padding_v" android:paddingRight="@dimen/wheel_title_bar_padding_v" android:paddingBottom="@dimen/wheel_title_bar_padding_v" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

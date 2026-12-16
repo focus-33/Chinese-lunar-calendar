@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/wheel_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/wheel_bottom_bar_cancel_size" android:textColor="@color/wheel_bottom_bar_cancel_color" android:gravity="center" android:id="@id/wheel_id_title_bar_cancel" android:padding="@dimen/wheel_bottom_bar_padding_v" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@android:string/cancel" android:layout_weight="1.0" />
+    <View android:background="@color/divide_line_color" android:layout_width="1.0px" android:layout_height="fill_parent" />
+    <TextView android:textSize="@dimen/wheel_bottom_bar_ok_size" android:textColor="@color/wheel_bottom_bar_ok_color" android:gravity="center" android:id="@id/wheel_id_title_bar_ok" android:padding="@dimen/wheel_bottom_bar_padding_v" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@android:string/ok" android:layout_weight="1.0" />
+</LinearLayout>

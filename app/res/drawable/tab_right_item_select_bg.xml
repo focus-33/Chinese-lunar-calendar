@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/tab_border_size" android:color="@color/tab_item_bg_color" />
+    <solid android:color="@color/tab_item_bg_color" />
+    <corners android:topRightRadius="@dimen/tab_item_corner_radius" android:bottomRightRadius="@dimen/tab_item_corner_radius" />
+</shape>

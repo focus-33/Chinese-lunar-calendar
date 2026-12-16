@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="adSize" format="string" />
+    <attr name="adSizes" format="string" />
+    <attr name="adUnitId" format="string" />
+    <attr name="alpha" format="float" />
+    <attr name="arrowDownColor" format="color" />
+    <attr name="buttonSize" format="reference">
+        <enum name="icon_only" value="2" />
+        <enum name="standard" value="0" />
+        <enum name="wide" value="1" />
+    </attr>
+    <attr name="circleCrop" format="boolean" />
+    <attr name="colorScheme" format="reference">
+        <enum name="auto" value="2" />
+        <enum name="dark" value="0" />
+        <enum name="light" value="1" />
+    </attr>
+    <attr name="font" format="reference" />
+    <attr name="fontProviderAuthority" format="string" />
+    <attr name="fontProviderCerts" format="reference" />
+    <attr name="fontProviderFetchStrategy">
+        <enum name="async" value="1" />
+        <enum name="blocking" value="0" />
+    </attr>
+    <attr name="fontProviderFetchTimeout" format="integer">
+        <enum name="forever" value="-1" />
+    </attr>
+    <attr name="fontProviderPackage" format="string" />
+    <attr name="fontProviderQuery" format="string" />
+    <attr name="fontProviderSystemFontFamily" format="string" />
+    <attr name="fontStyle">
+        <enum name="italic" value="1" />
+        <enum name="normal" value="0" />
+    </attr>
+    <attr name="fontVariationSettings" format="string" />
+    <attr name="fontWeight" format="integer" />
+    <attr name="imageAspectRatio" format="float" />
+    <attr name="imageAspectRatioAdjust">
+        <enum name="adjust_height" value="2" />
+        <enum name="adjust_width" value="1" />
+        <enum name="none" value="0" />
+    </attr>
+    <attr name="lStar" format="float" />
+    <attr name="nestedScrollViewStyle" format="reference" />
+    <attr name="queryPatterns" format="reference" />
+    <attr name="scopeUris" format="reference|string" />
+    <attr name="shortcutMatchRequired" format="boolean" />
+    <attr name="ttcIndex" format="integer" />
+    <attr name="vpiTabPageIndicatorStyle" format="reference" />
+    <attr name="wheelItemVerticalSpace" format="dimension" />
+    <attr name="wheelMaskLineColor" format="color" />
+    <attr name="wheelRotationX" format="float" />
+    <attr name="wheelShowCount" format="integer" />
+    <attr name="wheelTextColor" format="color" />
+    <attr name="wheelTextSize" format="dimension" />
+    <attr name="wheelTotalOffsetX" format="dimension" />
+    <attr name="wheelVelocityUnits" format="integer" />
+</resources>

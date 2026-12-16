@@ -415,6 +415,7 @@
     <public type="id" name="wide" id="0x7f0800a1" />
     <public type="id" name="wv_link" id="0x7f0800a2" />
     <public type="id" name="yiji_extra" id="0x7f0800a3" />
+    <public type="id" name="note_edit" id="0x7f0800a4" />
     <public type="integer" name="google_play_services_version" id="0x7f090000" />
     <public type="integer" name="status_bar_notification_info_maxnum" id="0x7f090001" />
     <public type="layout" name="calendar_main_activity" id="0x7f0a000b" />

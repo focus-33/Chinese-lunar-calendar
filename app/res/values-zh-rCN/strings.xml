@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="already_today">已经是今天了！</string>
+    <string name="app_name">简约日历</string>
+    <string name="call_notification_answer_action">接听</string>
+    <string name="call_notification_answer_video_action">视频通话</string>
+    <string name="call_notification_decline_action">拒接</string>
+    <string name="call_notification_hang_up_action">挂断</string>
+    <string name="call_notification_incoming_text">来电</string>
+    <string name="call_notification_ongoing_text">正在通话</string>
+    <string name="call_notification_screening_text">正在过滤来电</string>
+    <string name="common_google_play_services_enable_button">启用</string>
+    <string name="common_google_play_services_enable_text">您必须先启用 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_enable_title">启用 Google Play 服务</string>
+    <string name="common_google_play_services_install_button">安装</string>
+    <string name="common_google_play_services_install_text">您的设备没有安装 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_install_title">获取 Google Play 服务</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 服务的适用范围</string>
+    <string name="common_google_play_services_notification_ticker">Google Play服务出错</string>
+    <string name="common_google_play_services_unknown_issue">%1$s无法访问 Google Play 服务，请重试。</string>
+    <string name="common_google_play_services_unsupported_text">您的设备不支持 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">您必须先更新 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_update_title">更新 Google Play 服务</string>
+    <string name="common_google_play_services_updating_text">Google Play 服务当前正在更新，因此您无法运行%1$s。</string>
+    <string name="common_google_play_services_wear_update_text">必须使用新版 Google Play 服务。该服务很快就会自行更新。</string>
+    <string name="common_open_on_phone">在手机上打开</string>
+    <string name="common_signin_button_text">登录</string>
+    <string name="common_signin_button_text_long">使用 Google 帐号登录</string>
+    <string name="copy_toast_msg">链接已复制到剪贴板</string>
+    <string name="data_load_fail">数据加载失败</string>
+    <string name="date_after_today">%d天后</string>
+    <string name="date_after_tomorrow">后天</string>
+    <string name="date_before_today">%d天前</string>
+    <string name="date_before_yesterday">前天</string>
+    <string name="date_today">今天</string>
+    <string name="date_tomorrow">明天</string>
+    <string name="date_tools">日期工具</string>
+    <string name="date_yesterday">昨天</string>
+    <string name="extra_lunar_date_prefix">农历</string>
+    <string name="extra_week_in_year">第%d周</string>
+    <string name="fallback_menu_item_copy_link">复制链接</string>
+    <string name="fallback_menu_item_open_in_browser">在浏览器中打开</string>
+    <string name="fallback_menu_item_share_link">分享链接</string>
+    <string name="font_name1">小</string>
+    <string name="font_name2">正常</string>
+    <string name="font_name3">大</string>
+    <string name="font_name4">很大</string>
+    <string name="font_size">文字大小</string>
+    <string name="gregorian_to_lunar">公历转农历</string>
+    <string name="history_today">历史的今天</string>
+    <string name="history_today_prompt">点击查看更多</string>
+    <string name="holiday_tips" formatted="false">距离%s放假还有%d天</string>
+    <string name="hour_unit">点</string>
+    <string name="lunar_chronology_tips">★你知道吗？在算命先生那里%s年是从立春开始算的，不是春节哦。</string>
+    <string name="lunar_to_gregorian">农历转公历</string>
+    <string name="market_comment_btn">好评</string>
+    <string name="market_comment_msg">您的评价让我们做得更好!</string>
+    <string name="menu_select_date">选择日期</string>
+    <string name="menu_to_today">回到今天</string>
+    <string name="monday_is_first_day">周一在前</string>
+    <string name="native_body">主体</string>
+    <string name="native_headline">标题</string>
+    <string name="native_media_view">媒体视图</string>
+    <string name="next_day">后一天</string>
+    <string name="next_holiday_tips" formatted="false">温馨提示：离下次放假%s还有%d天</string>
+    <string name="next_item">后一条</string>
+    <string name="notifications_permission_confirm">允许</string>
+    <string name="notifications_permission_decline">不允许</string>
+    <string name="notifications_permission_title">允许应用向您发送通知吗？</string>
+    <string name="offline_dialog_image_description">图标</string>
+    <string name="offline_dialog_text">"感谢您的关注。
+我们会在您重新联网时分享更多资讯。"</string>
+    <string name="offline_notification_title">您已重新联网！让我们接着上次的进度继续吧</string>
+    <string name="offline_notification_title_with_advertiser">您已重新联网！不妨继续了解一下%s吧</string>
+    <string name="offline_opt_in_confirm">确定</string>
+    <string name="offline_opt_in_decline">不用了</string>
+    <string name="offline_opt_in_message">我们会向您发送包含广告客户网站链接的通知。</string>
+    <string name="offline_opt_in_title">在您重新联网后打开广告。</string>
+    <string name="previous_day">前一天</string>
+    <string name="previous_item">前一条</string>
+    <string name="privacy_agree">同意</string>
+    <string name="privacy_content">"在使用本应用之前，请仔细阅读以下内容：
+ 1.本应用无需注册个人账号，打开即用。
+ 2.本应用不收集您的任何个人隐私信息。
+ 3.本应用没有集成任何收集您的个人隐私信息的第三方软件开发包。
+ 4.关于个人隐私信息，如您有任何疑问，可发邮箱至concise.tech2018@gmail.com"</string>
+    <string name="privacy_disagree">不同意</string>
+    <string name="privacy_more">查看更多:</string>
+    <string name="privacy_title">用户协议和隐私政策</string>
+    <string name="result_by_day_format">相距%d天</string>
+    <string name="result_by_hour_format">相距%d个小时</string>
+    <string name="result_by_month_format" formatted="false">相距%d个月%d天</string>
+    <string name="result_by_year_format" formatted="false">相距%d年%d个月%d天</string>
+    <string name="s1">保存图片</string>
+    <string name="s2">允许广告将图片存储在图库中吗？</string>
+    <string name="s3">接受</string>
+    <string name="s4">拒绝</string>
+    <string name="s5">创建日历活动</string>
+    <string name="s6">允许广告创建日历活动吗？</string>
+    <string name="s7">测试广告</string>
+    <string name="select_dialog_lunar">农历</string>
+    <string name="select_dialog_solar">公历</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="sunday_is_first_day">周日在前</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tools_date_add">日期加减</string>
+    <string name="tools_date_add_prompt">输入天数</string>
+    <string name="tools_date_backward">向后加天数</string>
+    <string name="tools_date_by_day">按日</string>
+    <string name="tools_date_by_hour">按时</string>
+    <string name="tools_date_by_month">按月</string>
+    <string name="tools_date_by_year">按年</string>
+    <string name="tools_date_convert">公农历转换</string>
+    <string name="tools_date_forward">向前减天数</string>
+    <string name="tools_date_minus">日期间隔</string>
+    <string name="tools_input_begin_str">开始</string>
+    <string name="tools_input_end_str">结束</string>
+    <string name="tools_input_str">输入</string>
+    <string name="tools_lunar_8_ch">八字</string>
+    <string name="tools_lunar_five">五行</string>
+    <string name="tools_result_empty">请先输入天数</string>
+    <string name="tools_result_prompt">计算结果</string>
+    <string name="watermark_label_prefix">AdMob -</string>
+</resources>

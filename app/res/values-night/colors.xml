@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="content_text_color">@android:color/white</color>
+    <color name="normal_information_color">@android:color/secondary_text_dark</color>
+    <color name="normal_text_color">@android:color/primary_text_dark</color>
+</resources>

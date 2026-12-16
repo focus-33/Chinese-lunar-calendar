@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="already_today">已经是今天了！</string>
+    <string name="app_name">简约日历</string>
+    <string name="data_load_fail">数据加载失败</string>
+    <string name="date_after_today">%d天后</string>
+    <string name="date_after_tomorrow">后天</string>
+    <string name="date_before_today">%d天前</string>
+    <string name="date_before_yesterday">前天</string>
+    <string name="date_today">今天</string>
+    <string name="date_tomorrow">明天</string>
+    <string name="date_tools">日期工具</string>
+    <string name="date_yesterday">昨天</string>
+    <string name="extra_lunar_date_prefix">农历</string>
+    <string name="extra_week_in_year">第%d周</string>
+    <string name="font_name1">小</string>
+    <string name="font_name2">正常</string>
+    <string name="font_name3">大</string>
+    <string name="font_name4">很大</string>
+    <string name="font_size">文字大小</string>
+    <string name="gregorian_to_lunar">公历转农历</string>
+    <string name="history_today">历史的今天</string>
+    <string name="history_today_prompt">点击查看更多</string>
+    <string name="holiday_tips" formatted="false">距离%s放假还有%d天</string>
+    <string name="hour_unit">点</string>
+    <string name="lunar_chronology_tips">★你知道吗？在算命先生那里%s年是从立春开始算的，不是春节哦。</string>
+    <string name="lunar_to_gregorian">农历转公历</string>
+    <string name="market_comment_btn">好评</string>
+    <string name="market_comment_msg">您的评价让我们做得更好!</string>
+    <string name="menu_select_date">选择日期</string>
+    <string name="menu_to_today">回到今天</string>
+    <string name="monday_is_first_day">周一在前</string>
+    <string name="next_day">后一天</string>
+    <string name="next_holiday_tips" formatted="false">温馨提示：离下次放假%s还有%d天</string>
+    <string name="next_item">后一条</string>
+    <string name="previous_day">前一天</string>
+    <string name="previous_item">前一条</string>
+    <string name="privacy_agree">同意</string>
+    <string name="privacy_content">"在使用本应用之前，请仔细阅读以下内容：
+ 1.本应用无需注册个人账号，打开即用。
+ 2.本应用不收集您的任何个人隐私信息。
+ 3.本应用没有集成任何收集您的个人隐私信息的第三方软件开发包。
+ 4.关于个人隐私信息，如您有任何疑问，可发邮箱至concise.tech2018@gmail.com"</string>
+    <string name="privacy_disagree">不同意</string>
+    <string name="privacy_more">查看更多:</string>
+    <string name="privacy_title">用户协议和隐私政策</string>
+    <string name="result_by_day_format">相距%d天</string>
+    <string name="result_by_hour_format">相距%d个小时</string>
+    <string name="result_by_month_format" formatted="false">相距%d个月%d天</string>
+    <string name="result_by_year_format" formatted="false">相距%d年%d个月%d天</string>
+    <string name="select_dialog_lunar">农历</string>
+    <string name="select_dialog_solar">公历</string>
+    <string name="sunday_is_first_day">周日在前</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tools_date_add">日期加减</string>
+    <string name="tools_date_add_prompt">输入天数</string>
+    <string name="tools_date_backward">向后加天数</string>
+    <string name="tools_date_by_day">按日</string>
+    <string name="tools_date_by_hour">按时</string>
+    <string name="tools_date_by_month">按月</string>
+    <string name="tools_date_by_year">按年</string>
+    <string name="tools_date_convert">公农历转换</string>
+    <string name="tools_date_forward">向前减天数</string>
+    <string name="tools_date_minus">日期间隔</string>
+    <string name="tools_input_begin_str">开始</string>
+    <string name="tools_input_end_str">结束</string>
+    <string name="tools_input_str">输入</string>
+    <string name="tools_lunar_8_ch">八字</string>
+    <string name="tools_lunar_five">五行</string>
+    <string name="tools_result_empty">请先输入天数</string>
+    <string name="tools_result_prompt">计算结果</string>
+</resources>

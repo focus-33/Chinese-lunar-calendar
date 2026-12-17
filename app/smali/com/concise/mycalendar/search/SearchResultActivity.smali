@@ -40,14 +40,14 @@
     return-void
   :L0
   .array-data 4
-    -8t -21t -36t -1t
-    -32t -26t -1t -1t
-    -36t -20t -26t -1t
-    -7t -29t -21t -1t
-    -52t -13t -1t -1t
-    -22t -13t -35t -1t
-    -17t -29t -3t -1t
-    -46t -23t -1t -1t
+    0xffdcebf8
+    0xffffe6e0
+    0xffe6ecdc
+    0xffebe3f9
+    0xfffff3cc
+    0xffddf3ea
+    0xfffde3ef
+    0xffffe9d2
   .end array-data
 .end method
 

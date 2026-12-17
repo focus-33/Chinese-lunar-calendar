@@ -41,6 +41,8 @@
 
     invoke-direct {v1}, Ls0/c;-><init>()V
 
+    invoke-static {p0, v1}, Lcom/concise/mycalendar/search/SearchFlow;->applyJump(Landroid/app/Activity;Landroid/app/Fragment;)V
+
     sget v2, Lcom/concise/mycalendar/R$id;->id_content:I
 
     invoke-virtual {v0, v2, v1}, Landroid/app/FragmentTransaction;->add(ILandroid/app/Fragment;)Landroid/app/FragmentTransaction;

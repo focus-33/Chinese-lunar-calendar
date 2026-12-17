@@ -8,5 +8,6 @@
                 <category android:name="android.intent.category.APP_CALENDAR"/>
             </intent-filter>
         </activity>
+        <activity android:exported="false" android:name="com.concise.mycalendar.search.SearchResultActivity" android:screenOrientation="portrait"/>
     </application>
 </manifest>

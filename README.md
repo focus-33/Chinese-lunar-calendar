@@ -4,6 +4,7 @@
 
 ## 目录
 - `app/` apktool 工程 (`smali/` 代码, `res/` 资源, `AndroidManifest.xml`)
+- `java-src/` 日志搜索功能的 Java 源码、测试与 smali 生成脚本 (构建不依赖它, 见其中 README)
 - `build.sh` 一键构建 (下载并校验 apktool 与签名工具 → 打包 → zipalign → 签名)
 - `.github/workflows/build.yml` GitHub Actions 自动构建
 

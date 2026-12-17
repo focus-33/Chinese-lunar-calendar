@@ -1913,6 +1913,25 @@
     move-result p1
 
     .line 63
+    invoke-static {p0}, Lcom/concise/mycalendar/search/SearchFlow;->jumpDate(Landroid/app/Fragment;)[I
+
+    move-result-object v2
+
+    if-eqz v2, :cond_nojump
+
+    const/4 p3, 0x0
+
+    aget v1, v2, p3
+
+    const/4 p3, 0x1
+
+    aget v3, v2, p3
+
+    const/4 p3, 0x2
+
+    aget p1, v2, p3
+
+    :cond_nojump
     invoke-virtual {p2, v1, v3, p1}, Lcom/concise/mycalendar/views/CalendarView;->setDate(III)V
 
     .line 64
@@ -2243,6 +2262,17 @@
 
     .line 12
     .line 13
+    const/4 v2, 0x3
+
+    if-ne v0, v2, :cond_search
+
+    iget-object v0, p0, Ls0/c;->c:Lcom/concise/mycalendar/activity/CalendarMainActivity;
+
+    invoke-static {v0}, Lcom/concise/mycalendar/search/SearchFlow;->start(Landroid/content/Context;)V
+
+    return v1
+
+    :cond_search
     const/4 p1, 0x0
 
     .line 14
@@ -2448,6 +2478,12 @@
     move-result-object v3
 
     .line 37
+    invoke-interface {p1, v2, v1, v1, v3}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
+
+    const/4 v1, 0x3
+
+    const-string v3, "\u65e5\u5fd7\u641c\u7d22"
+
     invoke-interface {p1, v2, v1, v1, v3}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
 
     .line 38

@@ -580,6 +580,30 @@
     return-void
 .end method
 
+# 点击日期的瞬间就通知"日期已选中"(原先要等约 550ms 的选中动画播完才通知, 造成信息刷新延迟)
+.method private fireDatePicked()V
+    .locals 5
+
+    iget-object v0, p0, Lcom/concise/mycalendar/views/MonthView;->onDatePickedListener:Lcom/concise/mycalendar/views/CalendarView$OnDatePickedListener;
+
+    if-eqz v0, :cond_0
+
+    new-instance v1, Lr0/a;
+
+    iget v2, p0, Lcom/concise/mycalendar/views/MonthView;->centerYear:I
+
+    iget v3, p0, Lcom/concise/mycalendar/views/MonthView;->centerMonth:I
+
+    iget v4, p0, Lcom/concise/mycalendar/views/MonthView;->focusDay:I
+
+    invoke-direct {v1, v2, v3, v4}, Lr0/a;-><init>(III)V
+
+    invoke-interface {v0, v1}, Lcom/concise/mycalendar/views/CalendarView$OnDatePickedListener;->onDatePicked(Lr0/a;)V
+
+    :cond_0
+    return-void
+.end method
+
 .method static synthetic access$000(Lcom/concise/mycalendar/views/MonthView;)Lcom/concise/mycalendar/views/CalendarView$OnDatePickedListener;
     .locals 0
 
@@ -1979,6 +2003,8 @@
     .line 496
     .line 497
     invoke-virtual {v13, v3}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    invoke-direct {v1}, Lcom/concise/mycalendar/views/MonthView;->fireDatePicked()V
 
     .line 498
     .line 499

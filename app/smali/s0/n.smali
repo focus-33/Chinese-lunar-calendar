@@ -275,8 +275,23 @@
     :cond_0
     iget-object v3, p0, Ls0/n;->a:Landroid/widget/EditText;
 
+    invoke-virtual {v3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_same
+
     invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
+    :cond_same
     iput-object v1, p0, Ls0/n;->c:Ljava/lang/String;
 
     return-void

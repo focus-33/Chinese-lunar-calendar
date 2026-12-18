@@ -20,3 +20,4 @@ sparseResources: false
 doNotCompress:
 - resources.arsc
 - png
+- ttf

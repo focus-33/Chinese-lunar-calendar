@@ -58,8 +58,8 @@ public final class NoteSearch {
     static List<Hit> searchIn(Map<String, ?> all, int[] from, int[] to, String keyword) {
         ArrayList<Hit> out = new ArrayList<Hit>();
         if (keyword == null) return out;
-        String needle = keyword.trim().toLowerCase(Locale.ROOT);
-        if (needle.length() == 0) return out;
+        String needle = keyword.trim();
+        if (!hasSearchTerm(needle)) return out;
         int lo = key(from), hi = key(to);
         if (lo > hi) {
             int t = lo;
@@ -70,7 +70,7 @@ public final class NoteSearch {
             int k = parseKey(e.getKey());
             if (k < lo || k > hi || !(e.getValue() instanceof String)) continue;
             for (String s : sentences((String) e.getValue())) {
-                if (s.toLowerCase(Locale.ROOT).contains(needle)) {
+                if (matches(s, needle)) {
                     out.add(new Hit(k / 10000, k / 100 % 100, k % 100, s));
                 }
             }
@@ -84,6 +84,43 @@ public final class NoteSearch {
             }
         });
         return out;
+    }
+
+    /**
+     * 搜索表达式: 逗号分隔 OR 分组, 分号分隔 AND 关键词.
+     * 例如 "电费；100元，买菜" = (电费 AND 100元) OR 买菜.
+     */
+    static boolean matches(String text, String expression) {
+        if (text == null || expression == null) return false;
+        String content = text.toLowerCase(Locale.ROOT);
+        String[] groups = expression.split("[，,]", -1);
+        for (String group : groups) {
+            String[] terms = group.split("[；;]", -1);
+            boolean hasTerm = false;
+            boolean allMatch = true;
+            for (String raw : terms) {
+                String term = raw.trim().toLowerCase(Locale.ROOT);
+                if (term.length() == 0) continue;
+                hasTerm = true;
+                if (!content.contains(term)) {
+                    allMatch = false;
+                    break;
+                }
+            }
+            if (hasTerm && allMatch) return true;
+        }
+        return false;
+    }
+
+    private static boolean hasSearchTerm(String expression) {
+        if (expression == null) return false;
+        String[] groups = expression.split("[，,]", -1);
+        for (String group : groups) {
+            for (String raw : group.split("[；;]", -1)) {
+                if (raw.trim().length() > 0) return true;
+            }
+        }
+        return false;
     }
 
     /** "2026-12-16" -> 20261216, 不合法返回 -1 */

@@ -203,7 +203,7 @@ public final class SearchFlow {
         box.addView(range);
 
         final EditText et = new EditText(ctx);
-        et.setHint("多个关键词：；表示与，表示或");
+        et.setHint("多个关键词：空格表示与，逗号表示或");
         et.setSingleLine(true);
         et.setImeOptions(EditorInfo.IME_ACTION_SEARCH);
         et.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);

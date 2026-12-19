@@ -472,7 +472,7 @@
   :Lmatch_group
     if-ge v3, v2, :Lmatch_false
     aget-object v4, v1, v3
-    const-string v5, "[；;]"
+    const-string v5, "[\\\\s\\\\u3000]+"
     invoke-virtual { v4, v5 }, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
     move-result-object v5
     array-length v6, v5

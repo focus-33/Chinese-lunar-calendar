@@ -44,5 +44,12 @@ public class T {
         eq("只命中关键词所在语句", show(NoteSearch.searchIn(m,a,b,"买菜")), "2026-1-5[买菜花了50元]");
         eq("无命中", show(NoteSearch.searchIn(m,a,b,"不存在")), "");
         eq("空关键词", show(NoteSearch.searchIn(m,a,b,"  ")), "");
+        eq("AND 条件", Boolean.toString(NoteSearch.matches("交电费100元", "电费；100元")), "true");
+        eq("AND 缺少一个词", Boolean.toString(NoteSearch.matches("交电费100元", "电费；买菜")), "false");
+        eq("OR 条件", Boolean.toString(NoteSearch.matches("买菜花了50元", "电费，买菜")), "true");
+        eq("AND/OR 组合", Boolean.toString(NoteSearch.matches("交电费100元", "电费；买菜，100元；燃气")), "true");
+        eq("组合条件不满足", Boolean.toString(NoteSearch.matches("交电费100元", "电费；买菜，燃气；停车")), "false");
+        eq("英文标点兼容", Boolean.toString(NoteSearch.matches("ABC电费100元", "abc;100元,停车")), "true");
+        eq("忽略多余分隔符", Boolean.toString(NoteSearch.matches("电费100元", "；电费；；100元，")), "true");
     }
 }

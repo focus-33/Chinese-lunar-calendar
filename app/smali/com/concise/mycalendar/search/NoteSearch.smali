@@ -367,9 +367,6 @@
   :L1
   .line 61
     invoke-virtual { p3 }, Ljava/lang/String;->trim()Ljava/lang/String;
-    move-result-object v0
-    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
-    invoke-virtual { v0, v1 }, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
     move-result-object v5
   .line 62
     invoke-virtual { v5 }, Ljava/lang/String;->length()I
@@ -432,7 +429,7 @@
     sget-object v8, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
     invoke-virtual { v0, v8 }, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
     move-result-object v8
-    invoke-virtual { v8, v5 }, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-static { v8, v5 }, Lcom/concise/mycalendar/search/NoteSearch;->matches(Ljava/lang/String;Ljava/lang/String;)Z
     move-result v8
     if-eqz v8, :L5
   .line 74
@@ -456,6 +453,63 @@
     move v2, v1
     move v3, v0
     goto :L3
+.end method
+
+.method static matches(Ljava/lang/String;Ljava/lang/String;)Z
+  .registers 12
+  .prologue
+    const/4 v9, 0
+    if-eqz p0, :Lmatch_false
+    if-eqz p1, :Lmatch_false
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+    invoke-virtual { p0, v0 }, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[，,]"
+    invoke-virtual { p1, v1 }, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+    move-result-object v1
+    array-length v2, v1
+    move v3, v9
+  :Lmatch_group
+    if-ge v3, v2, :Lmatch_false
+    aget-object v4, v1, v3
+    const-string v5, "[；;]"
+    invoke-virtual { v4, v5 }, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+    move-result-object v5
+    array-length v6, v5
+    move v7, v9
+    const/4 v8, 1
+    const/4 v10, 0
+  :Lmatch_term
+    if-ge v7, v6, :Lmatch_group_done
+    aget-object v11, v5, v7
+    invoke-virtual { v11 }, Ljava/lang/String;->trim()Ljava/lang/String;
+    move-result-object v11
+    invoke-virtual { v11 }, Ljava/lang/String;->length()I
+    move-result v4
+    if-lez v4, :Lmatch_next_term
+    const/4 v10, 1
+    sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+    invoke-virtual { v11, v4 }, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+    move-result-object v11
+    invoke-virtual { v0, v11 }, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    move-result v4
+    if-nez v4, :Lmatch_next_term
+    const/4 v8, 0
+    goto :Lmatch_group_done
+  :Lmatch_next_term
+    add-int/lit8 v7, v7, 1
+    goto :Lmatch_term
+  :Lmatch_group_done
+    if-eqz v10, :Lmatch_next_group
+    if-eqz v8, :Lmatch_next_group
+    const/4 v0, 1
+    return v0
+  :Lmatch_next_group
+    add-int/lit8 v3, v3, 1
+    goto :Lmatch_group
+  :Lmatch_false
+    const/4 v0, 0
+    return v0
 .end method
 
 .method static sentences(Ljava/lang/String;)Ljava/util/List;

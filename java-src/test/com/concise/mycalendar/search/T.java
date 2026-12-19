@@ -48,7 +48,7 @@ public class T {
         eq("AND 缺少一个词", Boolean.toString(NoteSearch.matches("交电费100元", "电费 买菜")), "false");
         eq("OR 条件", Boolean.toString(NoteSearch.matches("买菜花了50元", "电费，买菜")), "true");
         eq("AND/OR 组合", Boolean.toString(NoteSearch.matches("交电费100元", "电费 买菜，100元 燃气")), "true");
-        eq("组合条件不满足", Boolean.toString(NoteSearch.matches("交电费100元", "电费；买菜，燃气；停车")), "false");
+        eq("组合条件不满足", Boolean.toString(NoteSearch.matches("交电费100元", "电费 买菜，燃气 停车")), "false");
         eq("英文逗号兼容", Boolean.toString(NoteSearch.matches("ABC电费100元", "abc 100元,停车")), "true");
         eq("多个空格作为 AND", Boolean.toString(NoteSearch.matches("交电费100元", "电费   100元")), "true");
         eq("全角空格作为 AND", Boolean.toString(NoteSearch.matches("交电费100元", "电费　100元")), "true");

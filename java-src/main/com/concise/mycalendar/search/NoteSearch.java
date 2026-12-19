@@ -87,15 +87,15 @@ public final class NoteSearch {
     }
 
     /**
-     * 搜索表达式: 逗号分隔 OR 分组, 分号分隔 AND 关键词.
-     * 例如 "电费；100元，买菜" = (电费 AND 100元) OR 买菜.
+     * 搜索表达式: 逗号分隔 OR 分组, 空格分隔 AND 关键词.
+     * 例如 "电费 100元，买菜" = (电费 AND 100元) OR 买菜.
      */
     static boolean matches(String text, String expression) {
         if (text == null || expression == null) return false;
         String content = text.toLowerCase(Locale.ROOT);
         String[] groups = expression.split("[，,]", -1);
         for (String group : groups) {
-            String[] terms = group.split("[；;]", -1);
+            String[] terms = group.split("[\\\\s\\\\u3000]+", -1);
             boolean hasTerm = false;
             boolean allMatch = true;
             for (String raw : terms) {
@@ -116,7 +116,7 @@ public final class NoteSearch {
         if (expression == null) return false;
         String[] groups = expression.split("[，,]", -1);
         for (String group : groups) {
-            for (String raw : group.split("[；;]", -1)) {
+            for (String raw : group.split("[\\\\s\\\\u3000]+", -1)) {
                 if (raw.trim().length() > 0) return true;
             }
         }
